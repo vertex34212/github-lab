@@ -18,6 +18,10 @@
 ## Макет Figma
 
 [Открыть макет в Figma](https://www.figma.com/design/6Do1vZPGG7r6tTtdV5OvWO/Untitled?node-id=0-1)
+## Изображение интерфейса
+
+<img width="2240" height="1616" alt="figma" src="https://github.com/user-attachments/assets/39f2d629-8179-46e7-bd7b-3d3f3d5b4284" />
+
 
 ## Автор
 
